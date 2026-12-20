@@ -13,5 +13,10 @@ dev = [
     "pytest",
 ]
 
+[[tool.uv.index]]
+name = "msft"
+url = "https://packagefeedproxy.microsoft.io/pypi/simple"
+default = true
+
 [tool.pytest.ini_options]
 pythonpath = ["."]
